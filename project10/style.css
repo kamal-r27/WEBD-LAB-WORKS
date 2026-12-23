@@ -49,6 +49,18 @@
   } 
 } 
  
+@media (max-width: 768px) { 
+  .nav-links { 
+    display: none; 
+    position: absolute; 
+    top: 60px; 
+    left: 0; 
+    right: 0; 
+    flex-direction: column; 
+    background-color: #333; 
+    padding: 15px 0; 
+  } 
+
 @media (min-width: 769px) and (max-width: 1024px) { 
   .nav-links a { 
     font-size: 0.9rem; 
