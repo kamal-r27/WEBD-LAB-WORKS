@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodBridge — Coming Soon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Hero Section -->
+  <header class="hero">
+    <h1>FoodBridge</h1>
+    <p class="tagline">Bridging extra food to empty plates.</p>
+  </header>
+
+  <main class="container">
+
+    <!-- About Food Waste -->
+    <section class="about">
+      <p>
+        Every day, large amounts of good, fresh food go to waste in homes, events,
+        and restaurants while many people nearby go to sleep hungry. FoodBridge aims
+        to connect surplus food with people who need it—quickly, safely, and simply.
+      </p>
+    </section>
+
+    <!-- Three Boxes: Donate, Collect, Deliver (Flexbox) -->
+    <section class="cards">
+      <div class="card">
+        <h2>Donate</h2>
+        <p>Share extra, untouched food from your home, hostel, or event instead of throwing it away.</p>
+      </div>
+
+      <div class="card">
+        <h2>Collect</h2>
+        <p>Local volunteers safely pick up and pack the donated food in clean containers.</p>
+      </div>
+
+      <div class="card">
+        <h2>Deliver</h2>
+        <p>Food reaches nearby shelters and families in need while it is still fresh.</p>
+      </div>
+    </section>
+
+    <!-- Coming Soon + Join Us Button -->
+    <section class="coming-soon">
+      <h2>Coming Soon</h2>
+      <p>We are building our platform. Want to be part of FoodBridge from day one?</p>
+      <a href="#join-form" class="btn">Join Us</a>
+    </section>
+
+    <!-- Small Join Us Form -->
+    <section id="join-form" class="form-section">
+      <h2>Join Us</h2>
+      <form action="thankyou.html" method="get">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="role">I want to</label>
+        <select id="role" name="role">
+          <option value="donate">Donate Food</option>
+          <option value="volunteer">Collect / Deliver Food</option>
+        </select>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Created by Kamal Singh Rawat &bull; FoodBridge</p>
+  </footer>
+
+</body>
+</html>
